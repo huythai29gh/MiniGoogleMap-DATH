@@ -1,0 +1,26 @@
+# === DANH SACH DINH (id, name, x, y) ===
+A,Cổng Chính,0.0,0.0
+B,Tòa nhà A1,2.0,3.0
+C,Thư viện Trung tâm,4.0,1.0
+D,Căng-tin,5.0,4.0
+E,Nhà xe sinh viên,1.0,-2.0
+F,Hội trường lớn,6.0,2.0
+G,Khoa CNTT,3.0,5.0
+H,Ký túc xá khu A,8.0,0.0
+I,Sân bóng đá,7.0,5.0
+K,Phòng thí nghiệm,3.0,2.0
+
+# === DANH SACH CANH (u, v, distance, traffic_factor) ===
+A,E,120.0,1.0
+A,B,100.0,2.5
+B,C,150.0,1.0
+B,K,90.0,1.0
+B,G,200.0,1.0
+C,E,180.0,1.0
+C,D,100.0,1.0
+D,K,110.0,1.0
+D,F,130.0,1.0
+D,G,170.0,1.0
+F,H,220.0,1.0
+F,I,140.0,1.0
+H,I,150.0,1.0
